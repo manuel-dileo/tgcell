@@ -29,8 +29,8 @@ We recommend using [Conda](https://docs.conda.io/) to create a dedicated environ
 Clone the repository and navigate to its directory:
 
 ```bash
-git clone <repository-url>
-cd <repository-directory>
+git clone [<repository-url>](https://github.com/manuel-dileo/tgcell.git)
+cd tgcell
 ```
 
 Create and activate the environment:
