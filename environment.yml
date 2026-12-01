@@ -1,0 +1,22 @@
+
+name: tgcell_env
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - networkx
+  - matplotlib
+  - h5py
+  - pip:
+      - torch-geometric==2.5.0
+      - torch-geometric-temporal==0.54.0
+      - scanpy==1.11.5
+      - anndata==0.12.10
+      - arboreto==0.1.6
