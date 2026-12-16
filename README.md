@@ -1,7 +1,7 @@
 
 # TGCell: Temporal Graph Learning for Modeling Cellular Dynamics
 
-This repository contains the implementation and experimental code for **TGCell: Temporal Graph Learning for Modeling Cellular Dynamics**, currently under review.
+This repository contains the implementation and experimental code for UNDER REVIEW
 
 TGCell models cellular dynamics through evolving gene regulatory networks (GRNs) inferred from single-cell transcriptomic data. The framework combines graph-based message passing with temporal modeling to forecast regulatory interactions, gene-expression changes, and future gene centrality.
 
